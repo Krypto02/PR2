@@ -10,3 +10,6 @@
 
 - Fecha: 06/12/2026
 
+- Experiencia con Git: En aprendizaje
+
+- Observaciones: Primera Pull Request realizada
